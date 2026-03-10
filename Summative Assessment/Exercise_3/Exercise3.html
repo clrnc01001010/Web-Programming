@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>J's Gallery</title>
+
+    <style>
+        body {
+            background-color: #d3d3d3;
+            font-family: Georgia, "Times New Roman", serif;
+            margin: 0;
+        }
+
+        .container {
+            width: 900px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 70px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            margin: 0 40px;
+            color: blue;
+            font-size: 20px;
+        }
+
+        .content {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .text {
+            width: 55%;
+            font-size: 20px;
+            line-height: 1.5;
+        }
+
+        .image {
+            width: 45%;
+        }
+
+        .image img {
+            width: 100%;
+            border: 3px solid #cfcfcf;
+        }
+
+
+        .gallery {
+            width: 900px;
+        }
+
+        .gallery video,
+        .gallery img {
+            height: 250px;
+            object-fit: cover;
+            float: left;
+        }
+
+        .gallery :nth-child(1) {
+            width: 585px;
+        }
+
+        .gallery :nth-child(2) {
+            width: 315px;
+        }
+
+        .gallery :nth-child(3) {
+            width: 315px;
+        }
+
+        .gallery :nth-child(4) {
+            width: 585px;
+        }
+
+        .gallery :nth-child(5) {
+            width: 585px;
+        }
+
+        .gallery :nth-child(6) {
+            width: 315px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>J's Gallery</h1>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+
+        <div class="content">
+
+            <div class="text">
+                <p>
+                    Lorem ipsum odor amet, consectetuer adipiscing elit. Praesent mollis adipiscing per id libero
+                    libero.
+                    Tempus pretium netus molestie scelerisque facilisis tristique volutpat ultricies. Nostra ligula ac
+                    pulvinar rutrum non rhoncus mauris facilisi. Quisque maximus commodo sollicitudin, montes congue
+                    imperdiet. Est malesuada vivamus vestibulum ante aenean class.
+                </p>
+
+                <p>
+                    Lectus ultrices nibh lobortis tempus facilisis sit conubia taciti. Non torquent amet nibh elit ante
+                    fermentum praesent cras. Et suspendisse egestas eros erat aptent sollicitudin. Nulla tortor purus
+                    posuere auctor himenaeos malesuada. Turpis phasellus enim venenatis aliquam pellentesque senectus,
+                    id ultrices. Praesent tellus consequat phasellus cubilia mattis mauris natoque litora.
+                </p>
+            </div>
+
+            <div class="image">
+                <img src="cow.jpg" alt="Highland cow">
+            </div>
+
+        </div>
+
+
+
+        <div class="gallery">
+
+            <video controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+
+            <img src="img4598.jpg" alt="road">
+            <img src="img4532.jpg" alt="mountains">
+            <img src="photo_2018_02_01.jpg" alt="sunset">
+            <img src="photo_2018_02_31.jpg" alt="ocean">
+            <img src="johns car jpg.jpg" alt="john's car">
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
